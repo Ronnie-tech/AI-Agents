@@ -1,12 +1,13 @@
 # AI-Agents
 
-A shared framework for three focused agents: data engineering, code review, and English literature. Agent definitions live in `.kilo/agent/`; reusable policies, prompts, and domain references live in the shared folders below.
+A shared framework for focused data engineering, code review, English literature, and pull request management agents. Agent definitions live in `.kilo/agent/`; reusable policies, prompts, and domain references live in the shared folders below.
 
 ## Agents
 
 - **R-data-engineer** builds and improves data engineering solutions across SQL, Python, Spark, Databricks, and Azure. It can produce pipelines, documentation, and tests.
 - **R-code-reviewer** examines changes for correctness, security, performance, readability, and maintainability, and recommends concrete fixes.
 - **S-professor** teaches English literature through explanations, summaries, interpretation, and essay-development support.
+- **R-PRManager** raises and audits pull requests for naming, tracking, description, validation, and changelog compliance.
 
 ## Repository Map
 
@@ -21,6 +22,8 @@ docs/         Framework architecture and contributor guidance
 tests/        Framework-level acceptance checks
 .kilo/agent/  Loadable Kilo agent definitions
 ```
+
+Pull request governance is defined by `docs/pr-sequence.json`, `docs/changelog.md`, and the R-PRManager contract under `agents/r-pr-manager/`.
 
 ## Use
 

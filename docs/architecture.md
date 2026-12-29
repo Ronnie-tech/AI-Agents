@@ -11,6 +11,7 @@
 - `workflows/` is for repeatable multi-step procedures that are useful across projects.
 - `examples/` demonstrates expected inputs and outputs; use synthetic or authorized material.
 - `tests/` checks framework structure and agent contract quality rather than a particular user's project.
+- `docs/pr-sequence.json` and `docs/changelog.md` are the authoritative PR sequence and human-readable change history; R-PRManager owns their update procedure.
 
 ## Change Guidelines
 
