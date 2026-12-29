@@ -13,7 +13,7 @@ Human-readable pull request history. Entries are chronological and use a unique 
 
 ## 0002 - feature/0002_add-pr-manager
 
-- **PR:** Pending GitHub assignment
+- **PR:** [#2](https://github.com/Ronnie-tech/AI-Agents/pull/2)
 - **Type:** feature
 - **Summary:** Added callable R-PRManager with PR raise/review procedures, deterministic response formats, and authoritative tracking.
 - **Branch:** `feature/0002_add-pr-manager`
